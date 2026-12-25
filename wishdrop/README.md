@@ -35,5 +35,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Manao Mode | [manao-mode.mp4](manao-mode/manao-mode.mp4) | [caption](manao-mode/caption.md) |
 | Bestie Test | [bestie-quiz.mp4](bestie-quiz/bestie-quiz.mp4) | [caption](bestie-quiz/caption.md) |
 | Diyon Ki Raat (Diwali) | [diwali.mp4](diwali/diwali.mp4) | [caption](diwali/caption.md) |
+| Gulal Wali Holi | [holi.mp4](holi/holi.mp4) | [caption](holi/caption.md) |
 
 Made by the NextGrade team.
