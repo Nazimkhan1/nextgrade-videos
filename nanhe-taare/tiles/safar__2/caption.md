@@ -1,0 +1,13 @@
+## safar__2 · 18.5 s · safar/2
+
+> **DRAFT: not approved for posting yet.** YouTube "Made for kids" setting is decided per video.
+
+**Title (hi):** दिन 2 — नन्हे तारे (हिंदी सफ़र)
+
+**Title (en):** Day 2 | Nanhe Taare kids app (Hindi Safar)
+
+**Description (hi):** नन्हे तारे ऐप में "दिन 2" (हिंदी सफ़र, मुफ़्त हिस्से में)। 2–7 साल के बच्चों के लिए हिंदी, English और বাংলা में सीखना। 7 दिन का फ़्री ट्रायल, कोई विज्ञापन नहीं: https://nanhe-taare.nextgrade.in/?src=yt
+
+**Description (en):** "Day 2" in the Nanhe Taare app (Hindi Safar, in the free part). Learning in Hindi, English and Bangla for kids aged 2–7. Free 7-day trial, no ads: https://nanhe-taare.nextgrade.in/?src=yt
+
+**Hashtags:** #NanheTaare #LearnHindi #HindiForKids #HeritageLanguage #KidsApp

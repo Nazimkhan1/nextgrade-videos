@@ -10,6 +10,6 @@ Every caption is a draft until it is approved for posting.
 | [Hindi words](shabd/) | 5 |
 | [Bangla](bangla/) | 5 |
 | [Demos for parents](demo/) | 5 |
-| [Every app tile](tiles/) | 370 |
+| [Every app tile](tiles/) | 399 |
 
 Made by the NextGrade team.
