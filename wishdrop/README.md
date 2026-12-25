@@ -11,5 +11,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Love Rose | [love-rose.mp4](love-rose/love-rose.mp4) | [caption](love-rose/caption.md) |
 | Swipe Right | [swipe-right.mp4](swipe-right/swipe-right.mp4) | [caption](swipe-right/caption.md) |
 | Wrapped | [wrapped.mp4](wrapped/wrapped.mp4) | [caption](wrapped/caption.md) |
+| Breaking News | [breaking-news.mp4](breaking-news/breaking-news.mp4) | [caption](breaking-news/caption.md) |
 
 Made by the NextGrade team.
