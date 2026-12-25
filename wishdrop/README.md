@@ -33,5 +33,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Proud of You (Congrats) | [congrats.mp4](congrats/congrats.mp4) | [caption](congrats/caption.md) |
 | Seen at 12:00 | [seen-12.mp4](seen-12/seen-12.mp4) | [caption](seen-12/caption.md) |
 | Manao Mode | [manao-mode.mp4](manao-mode/manao-mode.mp4) | [caption](manao-mode/caption.md) |
+| Bestie Test | [bestie-quiz.mp4](bestie-quiz/bestie-quiz.mp4) | [caption](bestie-quiz/caption.md) |
 
 Made by the NextGrade team.
