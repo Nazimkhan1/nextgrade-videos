@@ -17,5 +17,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Valentine Week | [valentine-week.mp4](valentine-week/valentine-week.mp4) | [caption](valentine-week/caption.md) |
 | Spin the Wheel | [spin-win.mp4](spin-win/spin-win.mp4) | [caption](spin-win/caption.md) |
 | Our Soundtrack | [our-soundtrack.mp4](our-soundtrack/our-soundtrack.mp4) | [caption](our-soundtrack/caption.md) |
+| Main Character | [main-character.mp4](main-character/main-character.mp4) | [caption](main-character/caption.md) |
 
 Made by the NextGrade team.
