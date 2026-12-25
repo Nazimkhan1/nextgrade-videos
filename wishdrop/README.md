@@ -14,5 +14,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Breaking News | [breaking-news.mp4](breaking-news/breaking-news.mp4) | [caption](breaking-news/caption.md) |
 | Bestie Mode | [bestie-bday.mp4](bestie-bday/bestie-bday.mp4) | [caption](bestie-bday/caption.md) |
 | Mere Hero Papa | [papa-bday.mp4](papa-bday/papa-bday.mp4) | [caption](papa-bday/caption.md) |
+| Valentine Week | [valentine-week.mp4](valentine-week/valentine-week.mp4) | [caption](valentine-week/caption.md) |
 
 Made by the NextGrade team.
