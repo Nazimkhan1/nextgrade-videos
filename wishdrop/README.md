@@ -1,0 +1,15 @@
+# Wish Drop reels
+
+Each card has its own folder: the video and its post caption.
+
+Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes.nextgrade.in
+
+| Card | Video | Caption |
+|---|---|---|
+| Birthday Update | [birthday-update.mp4](birthday-update/birthday-update.mp4) | [caption](birthday-update/caption.md) |
+| Bestie Ki Adalat | [bestie-adalat.mp4](bestie-adalat/bestie-adalat.mp4) | [caption](bestie-adalat/caption.md) |
+| Love Rose | [love-rose.mp4](love-rose/love-rose.mp4) | [caption](love-rose/caption.md) |
+| Swipe Right | [swipe-right.mp4](swipe-right/swipe-right.mp4) | [caption](swipe-right/caption.md) |
+| Wrapped | [wrapped.mp4](wrapped/wrapped.mp4) | [caption](wrapped/caption.md) |
+
+Made by the NextGrade team.
