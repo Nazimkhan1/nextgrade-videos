@@ -1,0 +1,11 @@
+## shabd-1 · Fruits
+
+> **DRAFT: not approved for posting yet.** YouTube "Made for kids" setting is decided per video.
+
+**Title:** फलों के नाम हिंदी में · Fruit names in Hindi for kids
+**Description:**
+सेब, केला, आम… फलों के नाम हिंदी और अंग्रेज़ी में सुनो और बोलो! नन्हे तारे: 2–7 साल के बच्चों के लिए सीखने का ऐप, कोई विज्ञापन नहीं।
+Apple, banana, mango… hear fruit names in Hindi and English and say them along! Nanhe Taare is a learning app for kids aged 2–7, with no ads.
+Try it: https://nanhe-taare.nextgrade.in/?src=yt
+Free to start; Nanhe Taare Plus has a free 7-day trial.
+**Hashtags:** #hindiwords #learnhindi #fruits #kidslearning #shorts
