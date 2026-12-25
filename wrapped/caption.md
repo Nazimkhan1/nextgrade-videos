@@ -1,4 +1,4 @@
-## wrapped (file: ~/www/nazim/videos/wishdrop/wrapped.mp4; made 25 Dec 2026, LEN s, silent: add Instagram music)
+## wrapped · 33s · silent (add Instagram music)
 Caption:
 Your bestie's whole year… wrapped 🎁
 214 cups of chai, 37 "bas 5 minute" lies, one legendary 3 AM Maggi memory 💀 and an inside joke only you two get.

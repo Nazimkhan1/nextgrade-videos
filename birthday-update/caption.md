@@ -1,4 +1,4 @@
-## birthday-update (file: ~/www/nazim/videos/wishdrop/birthday-update.mp4; made 25 Dec 2026, silent: add Instagram music)
+## birthday-update · 38s · silent (add Instagram music)
 Caption:
 Your friend just got a birthday update 📲😂
 Bug fixes, new features, one known bug that will never be fixed… and the install gets stuck at 99% (just like them) 💀

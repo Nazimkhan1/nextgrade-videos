@@ -1,4 +1,4 @@
-## love-rose (file: ~/www/nazim/videos/wishdrop/love-rose.mp4; made 25 Dec 2026, LEN s, silent: add Instagram music)
+## love-rose · 34s · silent (add Instagram music)
 Caption:
 Kuch baatein bolne mein sharam aati hai… isliye ek ख़त 💌
 Dil wali mohar todo, gulaab khilao, hamare pal palto, aur aakhir mein meri awaaz 🌹

@@ -1,4 +1,4 @@
-## bestie-adalat (file: ~/www/nazim/videos/wishdrop/bestie-adalat.mp4; made 25 Dec 2026, silent: add Instagram music)
+## bestie-adalat · 41s · silent (add Instagram music)
 Caption:
 Order! Order! ⚖️ Your bestie is on trial this birthday 😤
 3 charges (fries stolen, plans cancelled, hoodie never returned), every objection overruled, Exhibit A in an evidence bag… and the sentence? Life in your friendship, no parole 🔒
