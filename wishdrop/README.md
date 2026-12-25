@@ -26,5 +26,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Dil Ki Baat | [dil-ki-baat.mp4](dil-ki-baat/dil-ki-baat.mp4) | [caption](dil-ki-baat/caption.md) |
 | Shahi Birthday | [bday-royal.mp4](bday-royal/bday-royal.mp4) | [caption](bday-royal/caption.md) |
 | Raat ke 2 Baje | [raat-2-baje.mp4](raat-2-baje/raat-2-baje.mp4) | [caption](raat-2-baje/caption.md) |
+| Mirchi Meter | [mirchi-meter.mp4](mirchi-meter/mirchi-meter.mp4) | [caption](mirchi-meter/caption.md) |
 
 Made by the NextGrade team.
