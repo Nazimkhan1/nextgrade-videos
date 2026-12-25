@@ -1,4 +1,4 @@
-## love-wrapped · 40s · silent (add Instagram music)
+## love-wrapped · 37s · silent (add Instagram music)
 Caption:
 Our year, wrapped 💞
 4,280 minutes on call (and every minute felt short 🥹), one rainy-day memory, our #1 song on repeat, and a secret plan for next year hidden under a scratch card 🤫
