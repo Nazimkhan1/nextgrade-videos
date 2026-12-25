@@ -32,5 +32,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Sorry Na | [sorry.mp4](sorry/sorry.mp4) | [caption](sorry/caption.md) |
 | Proud of You (Congrats) | [congrats.mp4](congrats/congrats.mp4) | [caption](congrats/caption.md) |
 | Seen at 12:00 | [seen-12.mp4](seen-12/seen-12.mp4) | [caption](seen-12/caption.md) |
+| Manao Mode | [manao-mode.mp4](manao-mode/manao-mode.mp4) | [caption](manao-mode/caption.md) |
 
 Made by the NextGrade team.
