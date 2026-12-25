@@ -12,5 +12,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Swipe Right | [swipe-right.mp4](swipe-right/swipe-right.mp4) | [caption](swipe-right/caption.md) |
 | Wrapped | [wrapped.mp4](wrapped/wrapped.mp4) | [caption](wrapped/caption.md) |
 | Breaking News | [breaking-news.mp4](breaking-news/breaking-news.mp4) | [caption](breaking-news/caption.md) |
+| Bestie Mode | [bestie-bday.mp4](bestie-bday/bestie-bday.mp4) | [caption](bestie-bday/caption.md) |
 
 Made by the NextGrade team.
