@@ -20,5 +20,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Main Character | [main-character.mp4](main-character/main-character.mp4) | [caption](main-character/caption.md) |
 | Thinking of You | [thinking-of-you.mp4](thinking-of-you/thinking-of-you.mp4) | [caption](thinking-of-you/caption.md) |
 | Mother's Day | [mothers-day.mp4](mothers-day/mothers-day.mp4) | [caption](mothers-day/caption.md) |
+| Secret Santa | [secret-santa.mp4](secret-santa/secret-santa.mp4) | [caption](secret-santa/caption.md) |
 
 Made by the NextGrade team.
