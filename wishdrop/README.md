@@ -30,5 +30,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Saath Ke Saal (Anniversary) | [anniv-couple.mp4](anniv-couple/anniv-couple.mp4) | [caption](anniv-couple/caption.md) |
 | Mummy-Papa Ki Saalgirah | [anniv-parents.mp4](anniv-parents/anniv-parents.mp4) | [caption](anniv-parents/caption.md) |
 | Sorry Na | [sorry.mp4](sorry/sorry.mp4) | [caption](sorry/caption.md) |
+| Proud of You (Congrats) | [congrats.mp4](congrats/congrats.mp4) | [caption](congrats/caption.md) |
 
 Made by the NextGrade team.
