@@ -36,5 +36,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Bestie Test | [bestie-quiz.mp4](bestie-quiz/bestie-quiz.mp4) | [caption](bestie-quiz/caption.md) |
 | Diyon Ki Raat (Diwali) | [diwali.mp4](diwali/diwali.mp4) | [caption](diwali/caption.md) |
 | Gulal Wali Holi | [holi.mp4](holi/holi.mp4) | [caption](holi/caption.md) |
+| Secret Diary | [secret-diary.mp4](secret-diary/secret-diary.mp4) | [caption](secret-diary/caption.md) |
 
 Made by the NextGrade team.
