@@ -22,5 +22,6 @@ Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes
 | Mother's Day | [mothers-day.mp4](mothers-day/mothers-day.mp4) | [caption](mothers-day/caption.md) |
 | Secret Santa | [secret-santa.mp4](secret-santa/secret-santa.mp4) | [caption](secret-santa/caption.md) |
 | New Year Countdown | [newyear.mp4](newyear/newyear.mp4) | [caption](newyear/caption.md) |
+| Love Wrapped | [love-wrapped.mp4](love-wrapped/love-wrapped.mp4) | [caption](love-wrapped/caption.md) |
 
 Made by the NextGrade team.
