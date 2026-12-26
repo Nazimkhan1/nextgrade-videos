@@ -1,4 +1,4 @@
-## love-rose-voice · 37.6s · Hindi voice-over (keep IG music low, about 15–20%)
+## love-rose-voice · 46s · slowed to 0.8x · Hindi voice-over (keep IG music low, about 15–20%)
 
 > **DRAFT: not approved for posting yet.**
 
