@@ -1,6 +1,6 @@
 # Wish Drop reels
 
-Each card has its own folder: the video, its post caption, and a 15–20 s teaser that stops before the reveal (with its own caption).
+Each card has its own folder: the video, its post caption, a 15–20 s teaser that stops before the reveal (with its own caption), and `post.jpg`, an image post (1080×1350). General image posts with captions: [posts/](posts/).
 
 Short vertical videos (1080×1920, silent) of Wish Drop cards — https://wishes.nextgrade.in
 
